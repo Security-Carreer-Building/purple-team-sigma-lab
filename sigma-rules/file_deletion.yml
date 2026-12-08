@@ -1,0 +1,19 @@
+title: File Deletion using cipher or sdelete
+id: d4e5f6a7-b8c9-0123-def1-234567890123
+status: experimental
+description: Detects file deletion tools used to clear tracks
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    selection:
+        CommandLine|contains:
+            - 'cipher /w'
+            - 'sdelete'
+    condition: selection
+tags:
+    - attack.defense_evasion
+    - attack.t1070.004
+level: medium

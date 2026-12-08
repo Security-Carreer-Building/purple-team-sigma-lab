@@ -1,0 +1,19 @@
+title: Suspicious PowerShell Execution
+id: b2c3d4e5-f6a7-8901-bcde-f12345678901
+status: experimental
+description: Detects suspicious PowerShell command lines often used by attackers
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: powershell
+detection:
+    selection:
+        CommandLine|contains|all:
+            - '-enc'
+            - 'hidden'
+    condition: selection
+tags:
+    - attack.execution
+    - attack.t1059.001
+level: high

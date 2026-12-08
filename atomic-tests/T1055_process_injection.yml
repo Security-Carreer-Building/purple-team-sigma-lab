@@ -1,0 +1,5 @@
+attack_technique: T1055
+display_name: Process Injection
+executor:
+  command: |
+    echo "Simulating process injection"

@@ -1,0 +1,5 @@
+attack_technique: T1021.002
+display_name: SMB/Windows Admin Shares
+executor:
+  command: |
+    echo "Simulating PsExec execution"

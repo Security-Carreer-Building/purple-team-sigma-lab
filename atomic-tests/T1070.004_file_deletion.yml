@@ -1,0 +1,5 @@
+attack_technique: T1070.004
+display_name: File Deletion
+executor:
+  command: |
+    echo "Simulating file deletion"

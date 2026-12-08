@@ -1,0 +1,17 @@
+title: Suspicious Web Protocol Usage
+id: d0e1f2a3-b4c5-6789-4567-890123456789
+status: experimental
+description: Detects suspicious usage of web protocols for C2
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    category: proxy
+detection:
+    selection:
+        cs-method: 'POST'
+        cs-uri-stem|contains: '/upload'
+    condition: selection
+tags:
+    - attack.command_and_control
+    - attack.t1071.001
+level: medium

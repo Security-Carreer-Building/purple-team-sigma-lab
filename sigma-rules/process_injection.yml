@@ -1,0 +1,17 @@
+title: Process Injection
+id: b8c9d0e1-f2a3-4567-2345-678901234567
+status: experimental
+description: Detects process injection attempts
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    selection:
+        EventID: 8
+    condition: selection
+tags:
+    - attack.defense_evasion
+    - attack.t1055
+level: high

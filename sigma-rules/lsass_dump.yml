@@ -1,0 +1,18 @@
+title: LSASS Memory Dumping
+id: e5f6a7b8-c9d0-1234-ef12-345678901234
+status: experimental
+description: Detects attempts to dump LSASS memory to steal credentials
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    selection:
+        TargetImage|endswith: '\lsass.exe'
+        GrantedAccess: '0x1010'
+    condition: selection
+tags:
+    - attack.credential_access
+    - attack.t1003.001
+level: critical

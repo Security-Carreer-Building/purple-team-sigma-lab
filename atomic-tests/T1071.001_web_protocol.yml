@@ -1,0 +1,5 @@
+attack_technique: T1071.001
+display_name: Web Protocols
+executor:
+  command: |
+    echo "Simulating web protocol usage"

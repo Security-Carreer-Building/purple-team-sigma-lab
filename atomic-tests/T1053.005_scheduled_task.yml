@@ -1,0 +1,5 @@
+attack_technique: T1053.005
+display_name: Scheduled Task
+executor:
+  command: |
+    echo "Simulating scheduled task creation"

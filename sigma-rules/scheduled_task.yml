@@ -1,0 +1,17 @@
+title: Scheduled Task Creation
+id: f6a7b8c9-d0e1-2345-f123-456789012345
+status: experimental
+description: Detects creation of scheduled tasks for persistence
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    selection:
+        Image|endswith: '\schtasks.exe'
+    condition: selection
+tags:
+    - attack.persistence
+    - attack.t1053.005
+level: medium

@@ -1,0 +1,5 @@
+attack_technique: T1059.001
+display_name: PowerShell
+executor:
+  command: |
+    powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -Command "Write-Host 'Atomic Test'"

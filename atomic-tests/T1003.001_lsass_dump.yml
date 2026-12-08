@@ -1,0 +1,5 @@
+attack_technique: T1003.001
+display_name: LSASS Memory
+executor:
+  command: |
+    echo "Simulating LSASS dump"

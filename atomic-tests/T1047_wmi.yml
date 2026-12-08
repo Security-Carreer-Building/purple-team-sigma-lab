@@ -1,0 +1,5 @@
+attack_technique: T1047
+display_name: Windows Management Instrumentation
+executor:
+  command: |
+    echo "Simulating WMI execution"

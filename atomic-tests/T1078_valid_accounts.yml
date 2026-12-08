@@ -1,0 +1,5 @@
+attack_technique: T1078
+display_name: Valid Accounts
+executor:
+  command: |
+    echo "Simulating valid account usage"

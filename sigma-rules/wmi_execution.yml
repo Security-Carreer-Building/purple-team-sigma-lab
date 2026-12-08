@@ -1,0 +1,17 @@
+title: WMI Execution
+id: c9d0e1f2-a3b4-5678-3456-789012345678
+status: experimental
+description: Detects Windows Management Instrumentation execution
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: sysmon
+detection:
+    selection:
+        Image|endswith: '\wmic.exe'
+    condition: selection
+tags:
+    - attack.execution
+    - attack.t1047
+level: medium

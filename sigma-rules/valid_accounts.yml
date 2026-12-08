@@ -1,0 +1,18 @@
+title: Use of Built-in Administrator Account
+id: a7b8c9d0-e1f2-3456-1234-567890123456
+status: experimental
+description: Detects login using the built-in administrator account
+author: MiracleDvm
+date: 2026/12/08
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        TargetUserName: 'Administrator'
+        EventID: 4624
+    condition: selection
+tags:
+    - attack.defense_evasion
+    - attack.t1078
+level: medium
